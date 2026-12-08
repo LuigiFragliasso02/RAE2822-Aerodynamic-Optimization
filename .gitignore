@@ -221,3 +221,31 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+
+
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+
+# CFD generated results
+*.vtu
+*.vtk
+*.pvtu
+*.log
+
+# Reinforcement Learning
+runs/
+checkpoints/
+wandb/
+
+# Windows
+Thumbs.db
